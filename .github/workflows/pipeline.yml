@@ -211,7 +211,7 @@ jobs:
 
     steps:
       - name: Download verified deployment package
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: arabclinic-publish-${{ github.sha }}
           path: ${{ env.PUBLISH_DIR }}
